@@ -151,6 +151,7 @@ const sidebars = {
         'deployment/advanced-authentication',
         'deployment/advanced-permissions',
         'deployment/advanced-reverse-proxy',
+        'deployment/advanced-database-tls',
         'deployment/advanced-sso',
       ],
     },
